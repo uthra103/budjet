@@ -1,0 +1,21 @@
+body {
+  background-color: rgb(28, 36, 59);
+}
+
+#regbox {
+  margin-top: 200px;
+  margin-left: 100px;
+  background-color: aliceblue;
+  width: 300px;
+  height: 300px;
+  color: rgb(28, 36, 59);
+  font-family: "Epunda Slab", serif;
+}
+
+.row .but button {
+  background-color: rgb(28, 36, 59);
+  color: azure;
+  width: 80px;
+  border-radius: 10px;
+  gap: 10px;
+}

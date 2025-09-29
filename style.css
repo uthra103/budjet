@@ -1,0 +1,37 @@
+body {
+  background: url(https://private-banker.nridigital.com/private-banker/pbi_se_jul21/wealth_management_set_for_banner_year_in_2021/99729/wealth.960_0_1.jpg);
+  background-size: cover;
+
+}
+
+.head {
+  margin-top: 200px;
+  font-family: "Chela One", system-ui;
+
+}
+
+.para {
+  font-family: "Epunda Slab", serif;
+}
+
+.but {
+  font-family: "Epunda Slab", serif;
+  margin: 5px;
+
+}
+
+.login,
+.reg {
+  border: none;
+  padding: 3px;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  margin: 1px;
+}
+
+.login:hover,
+.reg:hover {
+  background-color: rgb(0, 58, 109);
+  color: aliceblue
+}
